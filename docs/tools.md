@@ -28,7 +28,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `bat@0.26.1` | cat with syntax highlighting and Git markers; also the man pager | both Macs |
 | `bun@1.4.4` | JavaScript runtime and package manager | both Macs |
 | `cargo:just-lsp@0.10.0` | Language server for justfiles | nabla-mac-raphael |
-| `cargo:linear-cli@0.3.28` | Linear issue tracker command line | nabla-mac-raphael |
+| `cargo:linear-cli@0.3.28` | Linear issue tracker command line | both Macs |
 | `chezmoi@2.74.0` | The dotfiles manager this repo is built for | both Macs |
 | `cmake@4.4.5` | Build system generator for C and C++ | both Macs |
 | `colima@0.10.3` | Docker container runtime in a lightweight VM, started at login | both Macs |

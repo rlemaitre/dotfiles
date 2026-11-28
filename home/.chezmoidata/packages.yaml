@@ -9,6 +9,7 @@ packages:
       - "atuin@18.24.5"
       - "bat@0.26.1"
       - "bun@1.4.4"
+      - "cargo:linear-cli@0.3.28"
       - "chezmoi@2.74.0"
       - "cmake@4.4.5"
       - "colima@0.10.3"
@@ -71,7 +72,6 @@ packages:
       - "java@oracle-graalvm-21.0.12"
     nabla-mac-raphael:
       - "cargo:just-lsp@0.10.0"
-      - "cargo:linear-cli@0.3.28"
       - "java@openjdk-25.0.2"
       - "npm:@zed-industries/claude-code-acp@0.16.2"
       - "npm:defuddle@0.19.6"
