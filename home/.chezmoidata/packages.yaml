@@ -168,6 +168,7 @@ packages:
         - "macwhisper"
         - "mutedeck"
         - "native-access"
+        - "ollama-app"
         - "openscad@snapshot"
         - "orion"
         - "pronotes"

@@ -153,6 +153,7 @@ casks:
   native-access: Native Instruments product manager
   notion: Notes and docs workspace
   obsidian: Markdown knowledge base
+  ollama-app: Runs open LLMs locally and in Ollama's cloud; the app starts the server and links the ollama command
   openscad@snapshot: Script-based 3D CAD
   orion: WebKit browser from Kagi
   postico: PostgreSQL client
