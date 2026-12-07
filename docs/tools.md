@@ -25,24 +25,24 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | Tool | What it is | Where |
 |---|---|---|
 | `atuin@18.26.0` | Searchable shell history (Ctrl-R), Catppuccin themed | both Macs |
-| `bat@0.26.1` | cat with syntax highlighting and Git markers; also the man pager | both Macs |
+| `bat@0.27.0` | cat with syntax highlighting and Git markers; also the man pager | both Macs |
 | `bun@1.4.5` | JavaScript runtime and package manager | both Macs |
-| `cargo:just-lsp@0.10.0` | Language server for justfiles | nabla-mac-raphael |
+| `cargo:just-lsp@0.13.0` | Language server for justfiles | nabla-mac-raphael |
 | `cargo:linear-cli@0.3.28` | Linear issue tracker command line | both Macs |
 | `chezmoi@2.74.2` | The dotfiles manager this repo is built for | both Macs |
 | `cmake@4.5.1` | Build system generator for C and C++ | both Macs |
 | `colima@0.10.3` | Docker container runtime in a lightweight VM, started at login | both Macs |
 | `coursier@2.1.27` | Scala and JVM artifact fetcher and launcher | both Macs |
-| `delta@0.20.1` | Syntax-highlighting pager for git diffs | both Macs |
+| `delta@0.23.0` | Syntax-highlighting pager for git diffs | both Macs |
 | `deno@2.9.8` | JavaScript and TypeScript runtime | both Macs |
 | `docker-cli@29.10.1` | Docker client; the engine runs in Colima | both Macs |
 | `eza@0.23.5` | ls replacement with icons and Git status (aliased to ls) | both Macs |
 | `fd@10.5.2` | Fast, friendly alternative to find | both Macs |
-| `fzf@0.74.5` | Fuzzy finder used by fzf-tab, zoxide and the shell | both Macs |
+| `fzf@0.75.0` | Fuzzy finder used by fzf-tab, zoxide and the shell | both Macs |
 | `gh@2.106.1` | GitHub command-line client | both Macs |
-| `github:docker/buildx@0.38.2` | Docker buildx plugin, linked into ~/.docker/cli-plugins | both Macs |
+| `github:docker/buildx@0.39.1` | Docker buildx plugin, linked into ~/.docker/cli-plugins | both Macs |
 | `github:docker/compose@5.8.1` | Docker Compose plugin, linked into ~/.docker/cli-plugins | both Macs |
-| `github:ivankovic/omnidiff@0.3.0` | Content-aware diff viewer (code, pictures, fonts, archives, PDFs) | both Macs |
+| `github:ivankovic/omnidiff@0.6.0` | Content-aware diff viewer (code, pictures, fonts, archives, PDFs) | both Macs |
 | `glow@3.1.0` | Markdown renderer for the terminal | both Macs |
 | `go:golang.org/x/tools/gopls@0.24.0` | Go language server (Neovim, Claude Code) | both Macs |
 | `go@1.27.4` | Go toolchain | both Macs |
@@ -53,12 +53,12 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `jq@1.8.2` | JSON processor | both Macs |
 | `just@1.59.0` | Command runner for justfiles | both Macs |
 | `lazydocker@0.25.2` | Terminal UI for Docker (alias lzd) | both Macs |
-| `lazygit@0.66.3` | Terminal UI for git | both Macs |
+| `lazygit@0.67.0` | Terminal UI for git | both Macs |
 | `lima@2.3.0` | Linux VM engine that Colima runs on | both Macs |
 | `lua-language-server@3.19.2` | Lua language server (Neovim, Claude Code) | both Macs |
 | `maven@3.10.2` | Java build tool | both Macs |
 | `neovim@0.12.7` | Editor, configured with LazyVim | both Macs |
-| `node@24.23.0` | Node.js runtime | both Macs |
+| `node@26.14.0` | Node.js runtime | both Macs |
 | `npm:@fission-ai/openspec@2.3.0` | OpenSpec CLI, specs and changes (proposal, deltas, design, tasks) that the kaizen plugin drives; telemetry off, see .zshenv | both Macs |
 | `npm:@mermaid-js/mermaid-cli@12.2.0` | Mermaid CLI (mmdc), renders Mermaid diagrams to SVG, PNG or PDF; the md-show plugin inlines its SVG | both Macs |
 | `npm:@slidev/cli@53.2.1` | Slidev, Markdown slide decks served and exported with the slidev command | both Macs |
@@ -73,28 +73,28 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `npm:tombi@1.11.4` | TOML formatter, linter and language server | both Macs |
 | `npm:typescript-language-server@6.1.0` | TypeScript language server (Claude Code) | both Macs |
 | `npm:typescript@6.0.3` | TypeScript compiler | both Macs |
-| `oh-my-posh@31.9.1` | Prompt renderer; the Catppuccin prompt lives in the repo | both Macs |
+| `oh-my-posh@33.4.2` | Prompt renderer; the Catppuccin prompt lives in the repo | both Macs |
 | `op@2.43.0` | 1Password CLI, unlocked by the desktop app | both Macs |
 | `pandoc@3.14` | Document converter; the md-show plugin renders Markdown to HTML with it | both Macs |
 | `pipx:mempalace@3.12.0` | Local memory for AI agents, mines Claude Code sessions into a searchable palace served over MCP (Claude plugin mempalace@mempalace) | both Macs |
 | `pipx:mlx-lm@0.32.2` | Runs and fine-tunes local LLMs on Apple Silicon with MLX (mlx_lm.generate, mlx_lm.server) | both Macs |
 | `pnpm@10.34.9` | Node package manager | both Macs |
 | `pre-commit@4.7.0` | Git hook manager | nabla-mac-raphael |
-| `prek@0.5.12` | Faster drop-in replacement for pre-commit | nabla-mac-raphael |
+| `prek@0.6.0` | Faster drop-in replacement for pre-commit | nabla-mac-raphael |
 | `python@3.12.16` | Python 3.12 | both Macs |
-| `ripgrep@15.2.0` | Fast grep alternative (aliased to grep) | both Macs |
+| `ripgrep@16.0.0` | Fast grep alternative (aliased to grep) | both Macs |
 | `rust@1.100.1` | Rust toolchain through rustup | both Macs |
 | `sbt@1.13.1` | Scala build tool | both Macs |
-| `shellcheck@0.11.0` | Shell script linter | both Macs |
+| `shellcheck@0.12.0` | Shell script linter | both Macs |
 | `shfmt@3.15.0` | Shell script formatter | both Macs |
 | `terraform@1.17.3` | Infrastructure as code (work infrastructure) | nabla-mac-raphael |
 | `tree-sitter@0.27.2` | Parser generator CLI that nvim-treesitter needs | both Macs |
 | `uv@0.13.13` | Fast Python package and project manager | both Macs |
 | `vivid@0.11.1` | Generates LS_COLORS from the Catppuccin theme | both Macs |
-| `worktrunk@0.81.0` | Git worktree manager (wt) | both Macs |
+| `worktrunk@0.83.0` | Git worktree manager (wt) | both Macs |
 | `yarn@4.19.0` | Node package manager | both Macs |
 | `yq@4.54.3` | YAML, JSON and TOML processor | both Macs |
-| `zoxide@0.10.0` | Smarter cd that jumps to frequently used directories | both Macs |
+| `zoxide@0.11.0` | Smarter cd that jumps to frequently used directories | both Macs |
 
 ## Homebrew taps
 
