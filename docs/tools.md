@@ -42,7 +42,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `gh@2.107.0` | GitHub command-line client | both Macs |
 | `github:docker/buildx@0.39.1` | Docker buildx plugin, linked into ~/.docker/cli-plugins | both Macs |
 | `github:docker/compose@5.8.1` | Docker Compose plugin, linked into ~/.docker/cli-plugins | both Macs |
-| `github:ivankovic/omnidiff@0.6.0` | Content-aware diff viewer (code, pictures, fonts, archives, PDFs) | both Macs |
+| `github:ivankovic/omnidiff@0.7.0` | Content-aware diff viewer (code, pictures, fonts, archives, PDFs) | both Macs |
 | `glow@3.1.0` | Markdown renderer for the terminal | both Macs |
 | `go:golang.org/x/tools/gopls@0.24.0` | Go language server (Neovim, Claude Code) | both Macs |
 | `go@1.27.5` | Go toolchain | both Macs |
@@ -53,11 +53,11 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `jq@1.8.2` | JSON processor | both Macs |
 | `just@1.59.0` | Command runner for justfiles | both Macs |
 | `lazydocker@0.25.2` | Terminal UI for Docker (alias lzd) | both Macs |
-| `lazygit@0.67.0` | Terminal UI for git | both Macs |
+| `lazygit@0.68.0` | Terminal UI for git | both Macs |
 | `lima@2.3.1` | Linux VM engine that Colima runs on | both Macs |
 | `lua-language-server@3.19.2` | Lua language server (Neovim, Claude Code) | both Macs |
 | `maven@3.10.3` | Java build tool | both Macs |
-| `neovim@0.12.7` | Editor, configured with LazyVim | both Macs |
+| `neovim@0.13.0` | Editor, configured with LazyVim | both Macs |
 | `node@26.15.0` | Node.js runtime | both Macs |
 | `npm:@fission-ai/openspec@2.4.1` | OpenSpec CLI, specs and changes (proposal, deltas, design, tasks) that the kaizen plugin drives; telemetry off, see .zshenv | both Macs |
 | `npm:@mermaid-js/mermaid-cli@12.2.0` | Mermaid CLI (mmdc), renders Mermaid diagrams to SVG, PNG or PDF; the md-show plugin inlines its SVG | both Macs |
@@ -91,7 +91,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `tree-sitter@0.27.2` | Parser generator CLI that nvim-treesitter needs | both Macs |
 | `uv@0.13.15` | Fast Python package and project manager | both Macs |
 | `vivid@0.11.1` | Generates LS_COLORS from the Catppuccin theme | both Macs |
-| `worktrunk@0.83.0` | Git worktree manager (wt) | both Macs |
+| `worktrunk@0.84.0` | Git worktree manager (wt) | both Macs |
 | `yarn@4.19.0` | Node package manager | both Macs |
 | `yq@4.55.1` | YAML, JSON and TOML processor | both Macs |
 | `zoxide@0.11.0` | Smarter cd that jumps to frequently used directories | both Macs |
