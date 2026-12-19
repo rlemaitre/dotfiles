@@ -81,7 +81,10 @@ My config lives in `home/dot_config/nvim/`. Enabled extras are in `lazyvim.json`
 
 ## Kotlin
 
-- Language server: `kotlin_language_server` (Mason). Formatting and lint: `ktlint`.
+- Language server: JetBrains `kotlin-lsp` (Homebrew formula), set in `lua/plugins/kotlin.lua`. The fwcd
+  `kotlin_language_server` of the LazyVim extra cannot read libraries built with Kotlin 2.2 or newer.
+- It is an early build that expires: keep it current with `brew upgrade`.
+- Formatting and lint: `ktlint` (Mason).
 - It needs a Gradle project at the root (`settings.gradle.kts`). In a loose `.kt` file, features are limited.
 
 ## Scala
