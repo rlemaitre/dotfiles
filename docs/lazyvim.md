@@ -136,6 +136,9 @@ No LazyVim extra exists for it. Files wrap and spell-check like Markdown (`autoc
 | `:checkhealth` | Find setup problems |
 | `<leader>l` | Open Lazy |
 
+Incremental builds run in a terminal split, not in nvim: `./gradlew -t compileKotlin` (or `-t test`) for Gradle,
+`sbt ~compile` for Scala. Both rerun on every change.
+
 After a change in `~/.config/nvim`, run `chezmoi re-add <file>`, or edit the repo and `chezmoi apply`
 (see [maintenance](maintenance.md)).
 
