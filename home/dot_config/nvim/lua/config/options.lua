@@ -3,3 +3,5 @@
 -- Only what differs from the LazyVim defaults is set here.
 
 vim.opt.swapfile = false
+vim.opt.scrolloff = 8
+vim.opt.colorcolumn = "120"
