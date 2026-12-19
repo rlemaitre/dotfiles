@@ -22,15 +22,15 @@
 </head>
 <body>
 <h1>LazyVim desk cheatsheet</h1>
-<p class="sub"><kbd>Spc</kbd> = Space, the leader key. Press it and wait: which-key lists every key. Lost? <kbd>Spc sk</kbd> searches all keymaps.</p>
+<p class="sub"><kbd>&lt;leader&gt;</kbd> = <kbd>Space</kbd>. Press it and wait: which-key lists every key. Lost? <kbd>&lt;leader&gt;sk</kbd> searches all keymaps.</p>
 
 <div class="grid">
 
 <section class="first">
   <h2>First 6 keys (week 1)</h2>
   <table>
-    <tr><td><kbd>Spc Spc</kbd></td><td>Find file</td></tr>
-    <tr><td><kbd>Spc /</kbd></td><td>Grep in project</td></tr>
+    <tr><td><kbd>&lt;leader&gt;&lt;space&gt;</kbd></td><td>Find file</td></tr>
+    <tr><td><kbd>&lt;leader&gt;/</kbd></td><td>Grep in project</td></tr>
     <tr><td><kbd>gd</kbd></td><td>Go to definition</td></tr>
     <tr><td><kbd>gr</kbd></td><td>References</td></tr>
     <tr><td><kbd>K</kbd></td><td>Hover docs / type</td></tr>
@@ -43,14 +43,14 @@
   <table>
     <tr><td><kbd>s</kbd> + 2 letters</td><td>flash: jump anywhere visible</td></tr>
     <tr><td><kbd>S</kbd></td><td>flash: select a syntax node</td></tr>
-    <tr><td><kbd>Spc e</kbd></td><td>File explorer</td></tr>
-    <tr><td><kbd>Spc ,</kbd></td><td>Open buffers</td></tr>
+    <tr><td><kbd>&lt;leader&gt;e</kbd></td><td>File explorer</td></tr>
+    <tr><td><kbd>&lt;leader&gt;,</kbd></td><td>Open buffers</td></tr>
     <tr><td><kbd>Shift-h</kbd> / <kbd>Shift-l</kbd></td><td>Prev / next buffer</td></tr>
     <tr><td><kbd>Ctrl-h/j/k/l</kbd></td><td>Move between windows</td></tr>
-    <tr><td><kbd>Spc bd</kbd></td><td>Close buffer</td></tr>
-    <tr><td><kbd>Spc -</kbd> <kbd>Spc |</kbd></td><td>Split below / right</td></tr>
+    <tr><td><kbd>&lt;leader&gt;bd</kbd></td><td>Close buffer</td></tr>
+    <tr><td><kbd>&lt;leader&gt;-</kbd> <kbd>&lt;leader&gt;|</kbd></td><td>Split below / right</td></tr>
     <tr><td><kbd>]]</kbd> / <kbd>[[</kbd></td><td>Next / prev use of word</td></tr>
-    <tr><td><kbd>Spc cs</kbd></td><td>Symbol outline</td></tr>
+    <tr><td><kbd>&lt;leader&gt;cs</kbd></td><td>Symbol outline</td></tr>
   </table>
 </section>
 
@@ -61,8 +61,8 @@
     <tr><td><kbd>gr</kbd></td><td>References</td></tr>
     <tr><td><kbd>K</kbd></td><td>Hover</td></tr>
     <tr><td><kbd>Ctrl-o</kbd> / <kbd>Ctrl-i</kbd></td><td>Jump back / forward</td></tr>
-    <tr><td><kbd>Spc ss</kbd></td><td>Symbols in file</td></tr>
-    <tr><td><kbd>Spc sS</kbd></td><td>Symbols in workspace</td></tr>
+    <tr><td><kbd>&lt;leader&gt;ss</kbd></td><td>Symbols in file</td></tr>
+    <tr><td><kbd>&lt;leader&gt;sS</kbd></td><td>Symbols in workspace</td></tr>
     <tr><td><kbd>gai</kbd> / <kbd>gao</kbd></td><td>Incoming / outgoing calls</td></tr>
   </table>
 </section>
@@ -70,13 +70,13 @@
 <section>
   <h2>Edit code</h2>
   <table>
-    <tr><td><kbd>Spc ca</kbd></td><td>Code action (fix, import)</td></tr>
-    <tr><td><kbd>Spc cr</kbd></td><td>Rename everywhere</td></tr>
-    <tr><td><kbd>Spc cf</kbd></td><td>Format</td></tr>
-    <tr><td><kbd>Spc co</kbd></td><td>Organize imports</td></tr>
-    <tr><td><kbd>Spc cd</kbd></td><td>Show diagnostic</td></tr>
+    <tr><td><kbd>&lt;leader&gt;ca</kbd></td><td>Code action (fix, import)</td></tr>
+    <tr><td><kbd>&lt;leader&gt;cr</kbd></td><td>Rename everywhere</td></tr>
+    <tr><td><kbd>&lt;leader&gt;cf</kbd></td><td>Format</td></tr>
+    <tr><td><kbd>&lt;leader&gt;co</kbd></td><td>Organize imports</td></tr>
+    <tr><td><kbd>&lt;leader&gt;cd</kbd></td><td>Show diagnostic</td></tr>
     <tr><td><kbd>]d</kbd> / <kbd>[d</kbd></td><td>Next / prev diagnostic</td></tr>
-    <tr><td><kbd>Spc xx</kbd></td><td>All diagnostics</td></tr>
+    <tr><td><kbd>&lt;leader&gt;xx</kbd></td><td>All diagnostics</td></tr>
     <tr><td><kbd>gcc</kbd> / <kbd>gc</kbd>+motion</td><td>Comment</td></tr>
     <tr><td><kbd>gsa</kbd> <kbd>gsd</kbd> <kbd>gsr</kbd></td><td>Surround add / del / replace</td></tr>
     <tr><td><kbd>Alt-j</kbd> / <kbd>Alt-k</kbd></td><td>Move line down / up</td></tr>
@@ -86,11 +86,11 @@
 <section>
   <h2>Search &amp; replace</h2>
   <table>
-    <tr><td><kbd>Spc sg</kbd></td><td>Live grep</td></tr>
-    <tr><td><kbd>Spc sw</kbd></td><td>Grep word / selection</td></tr>
-    <tr><td><kbd>Spc sr</kbd></td><td>Replace across files</td></tr>
-    <tr><td><kbd>Spc sR</kbd></td><td>Resume last search</td></tr>
-    <tr><td><kbd>Spc sh</kbd></td><td>Help pages</td></tr>
+    <tr><td><kbd>&lt;leader&gt;sg</kbd></td><td>Live grep</td></tr>
+    <tr><td><kbd>&lt;leader&gt;sw</kbd></td><td>Grep word / selection</td></tr>
+    <tr><td><kbd>&lt;leader&gt;sr</kbd></td><td>Replace across files</td></tr>
+    <tr><td><kbd>&lt;leader&gt;sR</kbd></td><td>Resume last search</td></tr>
+    <tr><td><kbd>&lt;leader&gt;sh</kbd></td><td>Help pages</td></tr>
     <tr><td><kbd>:%s/a/b/gc</kbd></td><td>Replace, confirm each</td></tr>
     <tr><td><kbd>:g/x/d</kbd></td><td>Delete lines matching x</td></tr>
   </table>
@@ -99,33 +99,33 @@
 <section>
   <h2>Git</h2>
   <table>
-    <tr><td><kbd>Spc gg</kbd></td><td>Lazygit</td></tr>
-    <tr><td><kbd>Spc gb</kbd></td><td>Blame line</td></tr>
-    <tr><td><kbd>Spc gd</kbd></td><td>Diff hunks</td></tr>
+    <tr><td><kbd>&lt;leader&gt;gg</kbd></td><td>Lazygit</td></tr>
+    <tr><td><kbd>&lt;leader&gt;gb</kbd></td><td>Blame line</td></tr>
+    <tr><td><kbd>&lt;leader&gt;gd</kbd></td><td>Diff hunks</td></tr>
     <tr><td><kbd>]h</kbd> / <kbd>[h</kbd></td><td>Next / prev hunk</td></tr>
-    <tr><td><kbd>Spc ghs</kbd> <kbd>ghr</kbd></td><td>Stage / reset hunk</td></tr>
-    <tr><td><kbd>Spc gi</kbd> <kbd>gp</kbd></td><td>GitHub issues / PRs</td></tr>
+    <tr><td><kbd>&lt;leader&gt;ghs</kbd> <kbd>ghr</kbd></td><td>Stage / reset hunk</td></tr>
+    <tr><td><kbd>&lt;leader&gt;gi</kbd> <kbd>gp</kbd></td><td>GitHub issues / PRs</td></tr>
   </table>
 </section>
 
 <section>
   <h2>Claude Code</h2>
   <table>
-    <tr><td><kbd>Spc ac</kbd></td><td>Toggle Claude pane</td></tr>
-    <tr><td><kbd>Spc af</kbd></td><td>Focus the pane</td></tr>
-    <tr><td><kbd>Spc ab</kbd></td><td>Add current buffer</td></tr>
-    <tr><td><kbd>Spc as</kbd> (visual)</td><td>Send selection</td></tr>
-    <tr><td><kbd>Spc ar</kbd> / <kbd>aC</kbd></td><td>Resume / continue session</td></tr>
-    <tr><td><kbd>Spc aa</kbd> / <kbd>ad</kbd></td><td>Accept / deny diff</td></tr>
+    <tr><td><kbd>&lt;leader&gt;ac</kbd></td><td>Toggle Claude pane</td></tr>
+    <tr><td><kbd>&lt;leader&gt;af</kbd></td><td>Focus the pane</td></tr>
+    <tr><td><kbd>&lt;leader&gt;ab</kbd></td><td>Add current buffer</td></tr>
+    <tr><td><kbd>&lt;leader&gt;as</kbd> (visual)</td><td>Send selection</td></tr>
+    <tr><td><kbd>&lt;leader&gt;ar</kbd> / <kbd>aC</kbd></td><td>Resume / continue session</td></tr>
+    <tr><td><kbd>&lt;leader&gt;aa</kbd> / <kbd>ad</kbd></td><td>Accept / deny diff</td></tr>
   </table>
 </section>
 
 <section>
   <h2>Scala (Metals)</h2>
   <table>
-    <tr><td><kbd>Spc me</kbd></td><td>Metals commands menu</td></tr>
-    <tr><td><kbd>Spc mc</kbd></td><td>Compile cascade</td></tr>
-    <tr><td><kbd>Spc cc</kbd></td><td>Run code lens (run / test)</td></tr>
+    <tr><td><kbd>&lt;leader&gt;me</kbd></td><td>Metals commands menu</td></tr>
+    <tr><td><kbd>&lt;leader&gt;mc</kbd></td><td>Compile cascade</td></tr>
+    <tr><td><kbd>&lt;leader&gt;cc</kbd></td><td>Run code lens (run / test)</td></tr>
     <tr><td><kbd>:MetalsImportBuild</kbd></td><td>Regenerate the build</td></tr>
     <tr><td><kbd>:MetalsInfo</kbd></td><td>Paths and settings</td></tr>
   </table>
@@ -135,11 +135,11 @@
 <section>
   <h2>Markdown &amp; AsciiDoc</h2>
   <table>
-    <tr><td><kbd>Spc cp</kbd></td><td>Browser preview</td></tr>
-    <tr><td><kbd>Spc cP</kbd></td><td>Stop preview (adoc)</td></tr>
-    <tr><td><kbd>Spc um</kbd></td><td>Rendered view (md)</td></tr>
-    <tr><td><kbd>Spc uw</kbd></td><td>Toggle wrap</td></tr>
-    <tr><td><kbd>Spc us</kbd></td><td>Toggle spell check</td></tr>
+    <tr><td><kbd>&lt;leader&gt;cp</kbd></td><td>Browser preview</td></tr>
+    <tr><td><kbd>&lt;leader&gt;cP</kbd></td><td>Stop preview (adoc)</td></tr>
+    <tr><td><kbd>&lt;leader&gt;um</kbd></td><td>Rendered view (md)</td></tr>
+    <tr><td><kbd>&lt;leader&gt;uw</kbd></td><td>Toggle wrap</td></tr>
+    <tr><td><kbd>&lt;leader&gt;us</kbd></td><td>Toggle spell check</td></tr>
   </table>
   <p class="note">Markdown, text and AsciiDoc wrap and spell-check on their own. Add a word: <kbd>zg</kbd>.</p>
 </section>
@@ -163,7 +163,7 @@
     <tr><td><kbd>:LazyExtras</kbd></td><td>Language packs on / off</td></tr>
     <tr><td><kbd>:Mason</kbd></td><td>Tools and servers</td></tr>
     <tr><td><kbd>:checkhealth vim.lsp</kbd></td><td>Attached servers</td></tr>
-    <tr><td><kbd>Spc sk</kbd></td><td>Search a keymap</td></tr>
+    <tr><td><kbd>&lt;leader&gt;sk</kbd></td><td>Search a keymap</td></tr>
   </table>
   <p class="note">After editing <code>~/.config/nvim</code>: <code>chezmoi re-add &lt;file&gt;</code>.</p>
 </section>
