@@ -2,4 +2,5 @@
 .DS_Store
 {{ if ne .machine "nabla-mac-raphael" }}
 Library/LaunchAgents/com.rlemaitre.standup-brief.plist
+.better-commits.json
 {{ end }}

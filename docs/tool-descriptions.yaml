@@ -94,7 +94,6 @@ formulae:
   mas: Mac App Store command line, installs the App Store apps
   mint: Swift command-line tool package manager
   mise: Tool manager; installed by brew because mise cannot install itself
-  nnn: Terminal file manager; no use seen, kept for review
   openconnect: VPN client for Cisco AnyConnect and compatible servers
   pinentry-mac: macOS passphrase prompt for GPG
   pkgconf: Build helper for C libraries; no use seen, kept for review

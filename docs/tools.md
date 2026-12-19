@@ -10,7 +10,7 @@ mise, then a Homebrew formula, then a cask, then the App Store. See [how it work
 |---|---|
 | [mise tools](#mise-tools) | 70 |
 | [Homebrew taps](#homebrew-taps) | 2 |
-| [Homebrew formulae](#homebrew-formulae) | 26 |
+| [Homebrew formulae](#homebrew-formulae) | 25 |
 | [Homebrew casks (apps and fonts)](#homebrew-casks-apps-and-fonts) | 60 |
 | [App Store apps (mas)](#app-store-apps-mas) | 23 |
 | [GitHub CLI extensions](#github-cli-extensions) | 2 |
@@ -33,7 +33,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `colima@0.10.3` | Docker container runtime in a lightweight VM, started at login | both Macs |
 | `coursier@2.1.27` | Scala and JVM artifact fetcher and launcher | both Macs |
 | `delta@0.23.0` | Syntax-highlighting pager for git diffs | both Macs |
-| `deno@2.9.9` | JavaScript and TypeScript runtime | both Macs |
+| `deno@2.9.9` | JavaScript and TypeScript runtime | nabla-mac-raphael |
 | `docker-cli@29.10.2` | Docker client; the engine runs in Colima | both Macs |
 | `eza@0.23.5` | ls replacement with icons and Git status (aliased to ls) | both Macs |
 | `fd@10.5.2` | Fast, friendly alternative to find | both Macs |
@@ -42,12 +42,12 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `github:docker/buildx@0.39.1` | Docker buildx plugin, linked into ~/.docker/cli-plugins | both Macs |
 | `github:docker/compose@5.8.1` | Docker Compose plugin, linked into ~/.docker/cli-plugins | both Macs |
 | `github:Finesssee/linear-cli@0.3.28` | Linear issue tracker command line | both Macs |
-| `github:ivankovic/omnidiff@0.7.0` | Content-aware diff viewer (code, pictures, fonts, archives, PDFs) | both Macs |
+| `github:ivankovic/omnidiff@0.7.0` | Content-aware diff viewer (code, pictures, fonts, archives, PDFs) | nabla-mac-raphael |
 | `glow@3.1.0` | Markdown renderer for the terminal | both Macs |
 | `go:golang.org/x/tools/gopls@0.24.0` | Go language server (Neovim, Claude Code) | both Macs |
 | `go@1.27.5` | Go toolchain | both Macs |
 | `gum@2.0.2` | Building blocks for pretty shell scripts | both Macs |
-| `hexyl@0.17.0` | Hex viewer | both Macs |
+| `hexyl@0.17.0` | Hex viewer | nabla-mac-raphael |
 | `java@openjdk-25.0.2` | JDK, Oracle GraalVM 21 on athena, OpenJDK 25 on nabla-mac-raphael | nabla-mac-raphael |
 | `java@oracle-graalvm-21.0.12` | JDK, Oracle GraalVM 21 on athena, OpenJDK 25 on nabla-mac-raphael | athena |
 | `jq@1.8.2` | JSON processor | both Macs |
@@ -56,14 +56,14 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `lazygit@0.68.0` | Terminal UI for git | both Macs |
 | `lima@2.3.1` | Linux VM engine that Colima runs on | both Macs |
 | `lua-language-server@3.19.2` | Lua language server (Neovim, Claude Code) | both Macs |
-| `maven@3.10.3` | Java build tool | both Macs |
+| `maven@3.10.3` | Java build tool | nabla-mac-raphael |
 | `neovim@0.13.0` | Editor, configured with LazyVim | both Macs |
 | `node@26.15.0` | Node.js runtime | both Macs |
 | `npm:@fission-ai/openspec@2.4.1` | OpenSpec CLI, specs and changes (proposal, deltas, design, tasks) that the kaizen plugin drives; telemetry off, see .zshenv | both Macs |
 | `npm:@mermaid-js/mermaid-cli@12.2.0` | Mermaid CLI (mmdc), renders Mermaid diagrams to SVG, PNG or PDF; the md-show plugin inlines its SVG | both Macs |
 | `npm:@slidev/cli@53.2.1` | Slidev, Markdown slide decks served and exported with the slidev command | both Macs |
 | `npm:@zed-industries/claude-code-acp@0.16.2` | Agent Client Protocol adapter that runs Claude Code inside Zed | nabla-mac-raphael |
-| `npm:better-commits@1.26.1` | Interactive conventional commits and branch names (git aliases bc and bb) | both Macs |
+| `npm:better-commits@1.26.1` | Interactive conventional commits and branch names (git aliases bc and bb) | nabla-mac-raphael |
 | `npm:ccusage@20.1.3` | Token and cost usage reports from local Claude Code logs (telemetry off, see env.zsh) | both Macs |
 | `npm:defuddle@0.19.13` | Extracts the main content of a web page as Markdown (the obsidian:defuddle skill) | nabla-mac-raphael |
 | `npm:eslint@10.17.0` | JavaScript and TypeScript linter | both Macs |
@@ -120,7 +120,6 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `mas` | Mac App Store command line, installs the App Store apps | both Macs |
 | `mint` | Swift command-line tool package manager | nabla-mac-raphael |
 | `mise` | Tool manager; installed by brew because mise cannot install itself | both Macs |
-| `nnn` | Terminal file manager; no use seen, kept for review | athena |
 | `openconnect` | VPN client for Cisco AnyConnect and compatible servers | nabla-mac-raphael |
 | `pinentry-mac` | macOS passphrase prompt for GPG | both Macs |
 | `pkgconf` | Build helper for C libraries; no use seen, kept for review | athena |

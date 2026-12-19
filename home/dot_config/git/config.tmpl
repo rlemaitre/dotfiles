@@ -1,7 +1,7 @@
 [alias]
+{{- if eq .machine "nabla-mac-raphael" }}
 	bb = "!better-branch"
 	bc = "!better-commits"
-{{- if eq .machine "nabla-mac-raphael" }}
 	ds = diff --staged
 	lg = log --graph --decorate --oneline --all
 	st = status
