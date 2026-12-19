@@ -9,7 +9,6 @@ packages:
       - "atuin@18.28.0"
       - "bat@0.27.0"
       - "bun@1.4.5"
-      - "cargo:linear-cli@0.3.28"
       - "chezmoi@2.75.0"
       - "cmake@4.5.1"
       - "colima@0.10.3"
@@ -23,6 +22,7 @@ packages:
       - "gh@2.107.0"
       - "github:docker/buildx@0.39.1"
       - "github:docker/compose@5.8.1"
+      - "github:Finesssee/linear-cli@0.3.28"
       - "github:ivankovic/omnidiff@0.7.0"
       - "glow@3.1.0"
       - "go@1.27.5"
@@ -57,7 +57,6 @@ packages:
       - "pnpm@10.34.10"
       - "python@3.12.16"
       - "ripgrep@16.0.0"
-      - "rust@1.100.1"
       - "sbt@1.13.2"
       - "shellcheck@0.12.0"
       - "shfmt@3.15.0"
@@ -78,6 +77,7 @@ packages:
       - "npm:gitnexus@1.6.12"
       - "pre-commit@4.7.0"
       - "prek@0.6.1"
+      - "rust@1.100.1"
       - "terraform@1.17.3"
   brew:
     taps:
@@ -226,9 +226,9 @@ packages:
   # rust-analyzer comes from rustup (not mise): ~/.cargo/bin/rust-analyzer is a rustup proxy that
   # shadows a mise copy in PATH, and the component matches the toolchain version.
   rustup_components:
-    common: [rust-analyzer]
+    common: []
     athena: []
-    nabla-mac-raphael: []
+    nabla-mac-raphael: [rust-analyzer]
   # Quick Look preview extensions: `use` = enabled, `ignore` = disabled. Applied by run_after_55_quicklook-extensions.sh.
   # Two extensions claiming one content type (Markdown) leave the winner to macOS, so the loser is set to `ignore`.
   quicklook_extensions:

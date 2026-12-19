@@ -9,7 +9,6 @@ mise:
   bat: cat with syntax highlighting and Git markers; also the man pager
   bun: JavaScript runtime and package manager
   cargo:just-lsp: Language server for justfiles
-  cargo:linear-cli: Linear issue tracker command line
   chezmoi: The dotfiles manager this repo is built for
   cmake: Build system generator for C and C++
   colima: Docker container runtime in a lightweight VM, started at login
@@ -23,6 +22,7 @@ mise:
   gh: GitHub command-line client
   github:docker/buildx: Docker buildx plugin, linked into ~/.docker/cli-plugins
   github:docker/compose: Docker Compose plugin, linked into ~/.docker/cli-plugins
+  github:Finesssee/linear-cli: Linear issue tracker command line
   github:ivankovic/omnidiff: Content-aware diff viewer (code, pictures, fonts, archives, PDFs)
   glow: Markdown renderer for the terminal
   go: Go toolchain

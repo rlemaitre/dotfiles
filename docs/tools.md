@@ -28,7 +28,6 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `bat@0.27.0` | cat with syntax highlighting and Git markers; also the man pager | both Macs |
 | `bun@1.4.5` | JavaScript runtime and package manager | both Macs |
 | `cargo:just-lsp@0.13.1` | Language server for justfiles | nabla-mac-raphael |
-| `cargo:linear-cli@0.3.28` | Linear issue tracker command line | both Macs |
 | `chezmoi@2.75.0` | The dotfiles manager this repo is built for | both Macs |
 | `cmake@4.5.1` | Build system generator for C and C++ | both Macs |
 | `colima@0.10.3` | Docker container runtime in a lightweight VM, started at login | both Macs |
@@ -42,6 +41,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `gh@2.107.0` | GitHub command-line client | both Macs |
 | `github:docker/buildx@0.39.1` | Docker buildx plugin, linked into ~/.docker/cli-plugins | both Macs |
 | `github:docker/compose@5.8.1` | Docker Compose plugin, linked into ~/.docker/cli-plugins | both Macs |
+| `github:Finesssee/linear-cli@0.3.28` | Linear issue tracker command line | both Macs |
 | `github:ivankovic/omnidiff@0.7.0` | Content-aware diff viewer (code, pictures, fonts, archives, PDFs) | both Macs |
 | `glow@3.1.0` | Markdown renderer for the terminal | both Macs |
 | `go:golang.org/x/tools/gopls@0.24.0` | Go language server (Neovim, Claude Code) | both Macs |
@@ -83,7 +83,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `prek@0.6.1` | Faster drop-in replacement for pre-commit | nabla-mac-raphael |
 | `python@3.12.16` | Python 3.12 | both Macs |
 | `ripgrep@16.0.0` | Fast grep alternative (aliased to grep) | both Macs |
-| `rust@1.100.1` | Rust toolchain through rustup | both Macs |
+| `rust@1.100.1` | Rust toolchain through rustup | nabla-mac-raphael |
 | `sbt@1.13.2` | Scala build tool | both Macs |
 | `shellcheck@0.12.0` | Shell script linter | both Macs |
 | `shfmt@3.15.0` | Shell script formatter | both Macs |
@@ -245,7 +245,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 
 | Tool | What it is | Where |
 |---|---|---|
-| `rust-analyzer` | Rust language server (Neovim, Claude Code) | both Macs |
+| `rust-analyzer` | Rust language server (Neovim, Claude Code) | nabla-mac-raphael |
 
 ## Quick Look extensions
 
