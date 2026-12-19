@@ -1,4 +1,4 @@
--- Show relative line numbers (absolute on the cursor line) in the snacks explorer, as in files.
+-- Snacks explorer: show relative line numbers (absolute on the cursor line) as in files, and show dotfiles.
 return {
   {
     "folke/snacks.nvim",
@@ -6,6 +6,7 @@ return {
       picker = {
         sources = {
           explorer = {
+            hidden = true, -- show dotfiles by default; `H` in the explorer toggles it
             win = { list = { wo = { number = true, relativenumber = true } } },
           },
         },
