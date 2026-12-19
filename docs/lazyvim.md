@@ -56,6 +56,18 @@ My config lives in `home/dot_config/nvim/`. Enabled extras are in `lazyvim.json`
 | `<A-j>` / `<A-k>` | Move the line or selection down / up |
 | `<leader>cc` | Run the code lens (Scala: run or test above a function) |
 
+## Completion (insert mode, blink.cmp)
+
+| Key | Does |
+| --- | --- |
+| `Ctrl-n` / `Ctrl-p` | Next / previous item (also the arrows) |
+| `Enter` or `Ctrl-y` | Accept the selected item |
+| `Ctrl-space` | Open the menu, or toggle the docs popup |
+| `Ctrl-e` | Close the menu |
+| `Tab` / `Shift-Tab` | Next / previous snippet field |
+| `Ctrl-b` / `Ctrl-f` | Scroll the docs popup |
+| `Ctrl-k` | Signature help |
+
 ## Search and replace
 
 | Key | Does |
