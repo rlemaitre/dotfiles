@@ -106,6 +106,15 @@ My config lives in `home/dot_config/nvim/`. Enabled extras are in `lazyvim.json`
 
 Lint comes from `markdownlint-cli2` with `~/.markdownlint-cli2.jsonc`.
 
+## AsciiDoc
+
+No LazyVim extra exists for it. Files wrap and spell-check like Markdown (`autocmds.lua`).
+
+| Key | Does |
+| --- | --- |
+| `<leader>cp` | Preview in the browser (refreshes on save) |
+| `<leader>cP` | Stop the preview |
+
 ## Text and scripts
 
 - `:%s/old/new/gc` replaces with confirmation. `:g/pattern/d` deletes matching lines.
