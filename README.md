@@ -85,6 +85,7 @@ More in [maintenance](docs/maintenance.md).
 - [Maintenance](docs/maintenance.md): add or remove a tool, add a machine, update, drift, troubleshooting, rollback
 - [Tools](docs/tools.md): everything installed, with a description (generated)
 - [Themes](docs/themes.md): how light and dark mode reach each tool
+- [LazyVim](docs/lazyvim.md): keys I use for Kotlin, Scala, Markdown and reading code, plus a learning plan
 - [Manual installs](docs/manual-installs.md): apps Homebrew cannot install
 - [Upstream watch](docs/upstream-watch.md): workarounds to remove when upstream is fixed
 
