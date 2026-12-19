@@ -8,10 +8,10 @@ mise, then a Homebrew formula, then a cask, then the App Store. See [how it work
 
 | Section | Entries |
 |---|---|
-| [mise tools](#mise-tools) | 71 |
+| [mise tools](#mise-tools) | 70 |
 | [Homebrew taps](#homebrew-taps) | 2 |
 | [Homebrew formulae](#homebrew-formulae) | 26 |
-| [Homebrew casks (apps and fonts)](#homebrew-casks-apps-and-fonts) | 61 |
+| [Homebrew casks (apps and fonts)](#homebrew-casks-apps-and-fonts) | 60 |
 | [App Store apps (mas)](#app-store-apps-mas) | 23 |
 | [GitHub CLI extensions](#github-cli-extensions) | 2 |
 | [Agent skills for Claude Code](#agent-skills-for-claude-code) | 1 |
@@ -77,7 +77,6 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `op@2.43.0` | 1Password CLI, unlocked by the desktop app | both Macs |
 | `pandoc@3.14` | Document converter; the md-show plugin renders Markdown to HTML with it | both Macs |
 | `pipx:mempalace@3.12.0` | Local memory for AI agents, mines Claude Code sessions into a searchable palace served over MCP (Claude plugin mempalace@mempalace) | both Macs |
-| `pipx:mlx-lm@0.32.2` | Runs and fine-tunes local LLMs on Apple Silicon with MLX (mlx_lm.generate, mlx_lm.server) | both Macs |
 | `pnpm@10.34.10` | Node package manager | both Macs |
 | `pre-commit@4.7.0` | Git hook manager | nabla-mac-raphael |
 | `prek@0.6.1` | Faster drop-in replacement for pre-commit | nabla-mac-raphael |
@@ -172,7 +171,6 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `inkscape` | Vector graphics editor | athena |
 | `intellij-idea` | JetBrains Java and Kotlin IDE | nabla-mac-raphael |
 | `jetbrains-toolbox` | Manager for JetBrains IDEs | both Macs |
-| `lm-studio` | Runs local LLMs with a chat UI and an OpenAI-compatible server | both Macs |
 | `logi-options+` | Logitech device software (needs a reboot) | athena |
 | `loopback` | Virtual audio devices | athena |
 | `macwhisper` | Speech to text | athena |
@@ -182,7 +180,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `native-access` | Native Instruments product manager | athena |
 | `notion` | Notes and docs workspace | nabla-mac-raphael |
 | `obsidian` | Markdown knowledge base | both Macs |
-| `ollama-app` | Runs open LLMs locally and in Ollama's cloud; the app starts the server and links the ollama command | athena |
+| `ollama-app` | Runs open LLMs locally and in Ollama's cloud; the app starts the server and links the ollama command | both Macs |
 | `openscad@snapshot` | Script-based 3D CAD | athena |
 | `postico` | PostgreSQL client | nabla-mac-raphael |
 | `pronotes` | Apple Notes extension | athena |

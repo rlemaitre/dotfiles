@@ -57,7 +57,6 @@ mise:
   op: 1Password CLI, unlocked by the desktop app
   pandoc: Document converter; the md-show plugin renders Markdown to HTML with it
   pipx:mempalace: Local memory for AI agents, mines Claude Code sessions into a searchable palace served over MCP (Claude plugin mempalace@mempalace)
-  pipx:mlx-lm: Runs and fine-tunes local LLMs on Apple Silicon with MLX (mlx_lm.generate, mlx_lm.server)
   pnpm: Node package manager
   pre-commit: Git hook manager
   prek: Faster drop-in replacement for pre-commit
@@ -143,7 +142,6 @@ casks:
   inkscape: Vector graphics editor
   intellij-idea: JetBrains Java and Kotlin IDE
   jetbrains-toolbox: Manager for JetBrains IDEs
-  lm-studio: Runs local LLMs with a chat UI and an OpenAI-compatible server
   logi-options+: Logitech device software (needs a reboot)
   loopback: Virtual audio devices
   macwhisper: Speech to text
