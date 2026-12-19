@@ -34,7 +34,6 @@ alias cat="bat"
 alias del="trash"
 alias grep="rg"
 alias diff="delta"
-alias top="gotop"
 alias pinentry='pinentry-mac'
 
 # fix fast typing
