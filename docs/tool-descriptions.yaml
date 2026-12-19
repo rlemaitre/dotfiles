@@ -155,7 +155,6 @@ casks:
   obsidian: Markdown knowledge base
   ollama-app: Runs open LLMs locally and in Ollama's cloud; the app starts the server and links the ollama command
   openscad@snapshot: Script-based 3D CAD
-  orion: WebKit browser from Kagi
   postico: PostgreSQL client
   pronotes: Apple Notes extension
   qlmarkdown: Quick Look previews of rendered Markdown
@@ -167,7 +166,6 @@ casks:
   syntax-highlight: Quick Look previews of source and config files
   terminal-browser: Chromium browser inside the terminal (kitty graphics), drivable by agents
   the-unarchiver: Archive extractor
-  vivaldi: Web browser
   vocaster-hub: Focusrite Vocaster interface control
   zed: Code editor
   zoom: Video meetings

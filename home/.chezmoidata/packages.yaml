@@ -170,11 +170,9 @@ packages:
         - "native-access"
         - "ollama-app"
         - "openscad@snapshot"
-        - "orion"
         - "pronotes"
         - "rekordbox"
         - "steam"
-        - "vivaldi"
         - "vocaster-hub"
       nabla-mac-raphael:
         - "anarlog"
