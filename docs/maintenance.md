@@ -34,7 +34,7 @@ Installing never removes anything: see [remove a tool](#remove-a-tool).
 
 If the app is already installed by hand, `brew install --cask --adopt <cask>` takes it over only when the installed
 version equals the cask's. Otherwise `brew install --cask --force <cask>` replaces it (close the app first); casks
-that run a vendor installer (DisplayLink, Logitech) need your password and a terminal.
+that run a vendor installer (Logitech) need your password and a terminal.
 
 ### Remove a tool
 

@@ -11,7 +11,7 @@ mise, then a Homebrew formula, then a cask, then the App Store. See [how it work
 | [mise tools](#mise-tools) | 70 |
 | [Homebrew taps](#homebrew-taps) | 2 |
 | [Homebrew formulae](#homebrew-formulae) | 25 |
-| [Homebrew casks (apps and fonts)](#homebrew-casks-apps-and-fonts) | 60 |
+| [Homebrew casks (apps and fonts)](#homebrew-casks-apps-and-fonts) | 59 |
 | [App Store apps (mas)](#app-store-apps-mas) | 23 |
 | [GitHub CLI extensions](#github-cli-extensions) | 2 |
 | [Agent skills for Claude Code](#agent-skills-for-claude-code) | 1 |
@@ -151,7 +151,6 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `claude` | Claude desktop app | both Macs |
 | `claude-code` | Claude Code command line | both Macs |
 | `discord` | Voice and text chat | athena |
-| `displaylink` | Drivers for DisplayLink docks (needs a reboot) | athena |
 | `elgato-camera-hub` | Elgato camera configuration | both Macs |
 | `elgato-capture-device-utility` | Elgato capture card configuration | athena |
 | `elgato-stream-deck` | Stream Deck software | both Macs |

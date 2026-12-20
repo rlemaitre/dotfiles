@@ -122,7 +122,6 @@ casks:
   claude: Claude desktop app
   claude-code: Claude Code command line
   discord: Voice and text chat
-  displaylink: Drivers for DisplayLink docks (needs a reboot)
   elgato-camera-hub: Elgato camera configuration
   elgato-capture-device-utility: Elgato capture card configuration
   elgato-stream-deck: Stream Deck software

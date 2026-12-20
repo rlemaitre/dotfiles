@@ -157,7 +157,6 @@ packages:
         - "betterdisplay"
         - "calibre"
         - "discord"
-        - "displaylink"
         - "elgato-capture-device-utility"
         - "freedom"
         - "inkscape"
