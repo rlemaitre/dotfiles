@@ -99,6 +99,16 @@ My config lives in `home/dot_config/nvim/`. Enabled extras are in `lazyvim.json`
 - Formatting and lint: `ktlint` (Mason).
 - It needs a Gradle project at the root (`settings.gradle.kts`). In a loose `.kt` file, features are limited.
 
+## Blood (athena only)
+
+- Language server: `blood lsp` (from the mise `blood` toolchain), set in `lua/plugins/blood.lua`. It is read-only:
+  diagnostics, hover (`K`), go to definition, symbols and folds. No format, rename or references yet.
+- Highlight and folds: tree-sitter parser from `anomalyco/tree-sitter-blood`. Filetype, indent and queries are copies
+  of Blood's `editors/nvim` at the pinned version (`ftdetect/`, `ftplugin/`, `indent/`, `lua/blood/`, `queries/blood/`):
+  copy them again when the pin in `packages.yaml` changes.
+- Update the toolchain through the pin, never with `blood update` (it manages `~/.blood`, not mise).
+- The server wants a `package.blood` or `workspace.blood` at the project root (`blood new` creates one).
+
 ## Scala
 
 - Server: Metals through `nvim-metals`, started on `scala`, `sbt` and `java` files. Java, coursier and sbt come from

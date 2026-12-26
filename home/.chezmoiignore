@@ -1,5 +1,13 @@
 {{- /* One pattern per line. Use {{ if eq .machine "athena" }} blocks for host-only files. */ -}}
 .DS_Store
+{{ if ne .machine "athena" }}
+.config/nvim/lua/plugins/blood.lua
+.config/nvim/ftdetect/blood.lua
+.config/nvim/ftplugin/blood.lua
+.config/nvim/indent/blood.lua
+.config/nvim/lua/blood
+.config/nvim/queries/blood
+{{ end }}
 {{ if ne .machine "nabla-mac-raphael" }}
 Library/LaunchAgents/com.rlemaitre.standup-brief.plist
 .better-commits.json

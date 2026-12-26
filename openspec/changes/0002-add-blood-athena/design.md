@@ -20,5 +20,6 @@
 
 ## Risks
 
-- `rtp = "editors/nvim"` clones the whole Blood repo (large) into lazy's plugin dir; lazy's `lazy-lock.json` pins it.
+- Blood's guide uses `rtp = "editors/nvim"`, which is not a lazy.nvim option, and a lazy clone of the repo is 316 MB.
+  So the six runtime files are copied at v0.0.23 and ignored on nabla; re-copy them when the pin moves.
 - Pre-alpha: syntax and the server change between releases.
