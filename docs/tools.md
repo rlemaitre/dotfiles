@@ -8,13 +8,13 @@ mise, then a Homebrew formula, then a cask, then the App Store. See [how it work
 
 | Section | Entries |
 |---|---|
-| [mise tools](#mise-tools) | 70 |
+| [mise tools](#mise-tools) | 71 |
 | [Homebrew taps](#homebrew-taps) | 2 |
 | [Homebrew formulae](#homebrew-formulae) | 25 |
 | [Homebrew casks (apps and fonts)](#homebrew-casks-apps-and-fonts) | 59 |
 | [App Store apps (mas)](#app-store-apps-mas) | 23 |
 | [GitHub CLI extensions](#github-cli-extensions) | 2 |
-| [Agent skills for Claude Code](#agent-skills-for-claude-code) | 1 |
+| [Agent skills for Claude Code](#agent-skills-for-claude-code) | 2 |
 | [rustup components](#rustup-components) | 1 |
 | [Quick Look extensions](#quick-look-extensions) | 3 |
 
@@ -39,6 +39,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 | `fd@10.5.2` | Fast, friendly alternative to find | both Macs |
 | `fzf@0.75.0` | Fuzzy finder used by fzf-tab, zoxide and the shell | both Macs |
 | `gh@2.107.0` | GitHub command-line client | both Macs |
+| `github:anomalyco/blood@0.0.23` | Blood, a fast systems language (compiler, tests, language server); athena only | athena |
 | `github:docker/buildx@0.39.1` | Docker buildx plugin, linked into ~/.docker/cli-plugins | both Macs |
 | `github:docker/compose@5.8.1` | Docker Compose plugin, linked into ~/.docker/cli-plugins | both Macs |
 | `github:Finesssee/linear-cli@0.3.28` | Linear issue tracker command line | both Macs |
@@ -235,6 +236,7 @@ Apps and tools installed by hand are in [manual installs](manual-installs.md).
 
 | Tool | What it is | Where |
 |---|---|---|
+| `blood` | Claude Code skill that teaches the agent to write Blood (athena only) | athena |
 | `gh-stack` | Claude Code skill that teaches the agent to use gh stack | both Macs |
 
 ## rustup components

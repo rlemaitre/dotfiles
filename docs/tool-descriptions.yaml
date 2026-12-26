@@ -23,6 +23,7 @@ mise:
   github:docker/buildx: Docker buildx plugin, linked into ~/.docker/cli-plugins
   github:docker/compose: Docker Compose plugin, linked into ~/.docker/cli-plugins
   github:Finesssee/linear-cli: Linear issue tracker command line
+  github:anomalyco/blood: Blood, a fast systems language (compiler, tests, language server); athena only
   github:ivankovic/omnidiff: Content-aware diff viewer (code, pictures, fonts, archives, PDFs)
   glow: Markdown renderer for the terminal
   go: Go toolchain
@@ -197,6 +198,7 @@ gh_extensions:
   github/gh-stack: Stacked pull requests for the GitHub CLI
 
 gh_skills:
+  blood: Claude Code skill that teaches the agent to write Blood (athena only)
   gh-stack: Claude Code skill that teaches the agent to use gh stack
 
 rustup:

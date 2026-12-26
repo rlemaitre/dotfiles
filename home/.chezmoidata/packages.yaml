@@ -62,6 +62,7 @@ packages:
       - "yq@4.55.1"
       - "zoxide@0.11.0"
     athena:
+      - "github:anomalyco/blood@0.0.23"
       - "java@oracle-graalvm-21.0.12"
     nabla-mac-raphael:
       - "cargo:just-lsp@0.13.1"
@@ -216,7 +217,8 @@ packages:
     # Installed to ~/.claude/skills/<skill> after `gh auth login`. Read a skill before adding it: it is instructions an agent follows.
     common:
       - {repo: github/gh-stack, skill: gh-stack, pin: v0.3.0}
-    athena: []
+    athena:
+      - {repo: anomalyco/blood, skill: blood, pin: v0.0.23}
     nabla-mac-raphael: []
   # rustup components for the `rust` toolchain installed by mise.
   # rust-analyzer comes from rustup (not mise): ~/.cargo/bin/rust-analyzer is a rustup proxy that
